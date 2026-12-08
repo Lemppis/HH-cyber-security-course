@@ -54,6 +54,9 @@ Closing the "Everyday Tech" Blind Spot: Knowing the latest tech trends is exciti
 
 Learning Through Stories: Real-world case studies, facilitated debates, and a live heist simulation make lessons stick, and directly provide compelling stories to reuse in future employee "how-to" lectures.
 
+### Disclosure
+I used Gemini 4 Neon AI-model to help in the organisation of the course structure. I told it about my own interests and what I would like to focus on this "dream course".
+
 ## References
 
 [^1]: CCDCOE s.a. NATO Cooperative Cyber Defence Centre of Excellence. URL: https://ccdcoe.org/. Accessed: 8 December 2026.
