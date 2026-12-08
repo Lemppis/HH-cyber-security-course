@@ -7,7 +7,7 @@ A dream course designed for IT leaders who bridge the gap between people and tec
 After completing this course, the student will be able to:
 
 *  Evaluate the underlying security architecture of common consumer and workplace technologies (smartphones, cloud apps, IoT, AI tools) and explain their real-world risks and how to use them safely.
-*  Analyze and research real-world breaches and data leaks to identify not just how they happened, but the human, organizational, and architectural why behind them.
+*  Analyze and research real-world breaches and data leaks to identify not just how they happened, but the human, organizational, and architectural reasons behind them.
 *  Apply modern defence frameworks: Translate NIST CSF, ISO 27001, and Zero Trust Architecture from abstract compliance documents into practical, human-friendly workplace habits.
 *  Recognize and counter emerging AI-driven attacks (deepfakes, automated phishing, prompt injection) and physical/OSINT-based social engineering.
 
